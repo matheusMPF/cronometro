@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/b00f5c5cfe.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="cronometro-area">
+        <span class="title">Cronômetro</span>
+        <div class="timer">
+            <span class="hour">00</span>
+            <span>:</span>
+            <span class="minute">00</span>
+            <span>:</span>
+            <span class="second">00</span>
+            <span>.</span>
+            <span class="millisecond">000</span>
+        </div>
+        
+        <div class="button-area">
+            <div class="button-area-start">
+                <button class="button-start" type="button" onclick="handleStart()">
+                    <i class="fa-solid fa-play"></i>
+                    <span>COMEÇAR</span>
+                </button>
+            </div>
+            <div class="button-area-others">
+                <button class="button-stop" type="button" onclick="handleStop()">
+                    <i class="fa-solid fa-pause"></i>
+                    <span>PARAR</span>
+                </button>
+                <button class="button-reset" type="button" onclick="handleReset()">
+                    <i class="fa-solid fa-arrow-rotate-left"></i>
+                    <span>REDEFINIR</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+</html>
